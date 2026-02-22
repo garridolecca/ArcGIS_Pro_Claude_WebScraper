@@ -1,0 +1,7 @@
+# Install these into ArcGIS Pro's Python environment.
+# Open the ArcGIS Pro Python Command Prompt and run:
+#   pip install -r requirements.txt
+
+requests>=2.31.0          # usually pre-installed in ArcGIS Pro
+beautifulsoup4>=4.12.0
+anthropic>=0.40.0
